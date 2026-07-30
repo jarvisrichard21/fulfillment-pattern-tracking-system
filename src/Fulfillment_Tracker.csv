@@ -1,0 +1,18 @@
+timestamp,itemId,size,stockLevel,curbside,delivery,inStore,shipToHome
+2026-07-29T10:36:21.970887,1111041700,1 gal,HIGH,TRUE,TRUE,TRUE,FALSE
+timestamp,itemId,size,stockLevel,curbside,delivery,inStore,shipToHome
+2026-07-29T12:45:18.453750,1111041700,1 gal,HIGH,TRUE,TRUE,TRUE,FALSE
+timestamp,itemId,size,stockLevel,curbside,delivery,inStore,shipToHome
+2026-07-29T13:31:28.734914,1111041700,1 gal,HIGH,TRUE,TRUE,FALSE,FALSE
+timestamp,itemId,size,stockLevel,curbside,delivery,inStore,shipToHome
+2026-07-29T14:24:17.131037,0001111041700,1 gal,HIGH,True,True,False,False
+timestamp,itemId,size,stockLevel,curbside,delivery,inStore,shipToHome
+2026-07-29T15:24:21.886740,0001111041700,1 gal,HIGH,True,True,True,False
+timestamp,itemId,size,stockLevel,curbside,delivery,inStore,shipToHome
+2026-07-29T16:25:24.182082,0001111041700,1 gal,HIGH,True,True,True,False
+timestamp,itemId,size,stockLevel,curbside,delivery,inStore,shipToHome
+2026-07-29T17:46:56.409489,0001111041700,1 gal,HIGH,True,True,True,False
+timestamp,itemId,size,stockLevel,curbside,delivery,inStore,shipToHome
+2026-07-29T18:25:02.465602,0001111041700,1 gal,HIGH,True,True,False,False
+timestamp,itemId,size,stockLevel,curbside,delivery,inStore,shipToHome
+2026-07-29T19:24:06.531240,0001111041700,1 gal,HIGH,True,True,False,False
