@@ -15,9 +15,11 @@ A single‑day time‑series study capturing fulfillment availability using the 
 -Imported csv library in Python. Wrote column header and row. Appended several rows of data into a table for analysis. 
 
 -Uploaded final data into PowerBI for visualization.
-![Dashboard Screenshot](matrix-heatmap.png) 
+<img src= "images/matrix-heatmap.png" alt="image of heatmap matrix visualization"/>
 
-![Dashboard Screenshot](chart-powerBI.png)
+<img src= "images/chart-powerBI.png" alt="image of cluster column chart visualization"/>
+
+
 
 
 # Challenges 
